@@ -1,5 +1,3 @@
-![](https://komarev.com/ghpvc/?username=juanjoowendler&color=FF9900&label=Profile+views)
-
 # Hello, I'm Juanjo
 
 I am a final-year student of Information Systems Engineering, my professional interests are Backend Software Development and Data Science. I have hands-on experience from real academic and personal projects, and I have a solid conversational level of English.
