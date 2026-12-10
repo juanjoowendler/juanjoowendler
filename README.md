@@ -1,6 +1,6 @@
 # Hello, I'm Juanjo
 
-I am a final-year student of Information Systems Engineering, my professional interests are Backend Software Development and Data Science. I have hands-on experience from real academic and personal projects, and I have a solid conversational level of English.
+I am a final-year student of Information Systems Engineering currently working in Data Science. I have hands-on experience from real academic and personal projects, and I have a solid conversational level of English. I invite you to review my projects in a more visual way in this portfolio.
 
 ### Portfolio
 
